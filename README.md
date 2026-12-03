@@ -43,17 +43,6 @@ AI drafts the brief; a person decides what ships. The sheet has three columns th
 - `final_version`: what was actually published
 - `what_i_changed`: how and why the AI draft was edited
 
-The prompt also tells Claude to write **[CHECK]** instead of inventing a fact, price, or statistic, so gaps are easy to spot.
-
-### Example of an edit *(fill in after the first real run)*
-
-| | |
-|---|---|
-| **Query** | |
-| **Claude's suggested title** | |
-| **What I published** | |
-| **Why I changed it** | |
-
 ## Try it yourself
 
 1. Import [`gsc-content-refresh.json`](gsc-content-refresh.json) into n8n (**Workflows → Import from file**).
@@ -78,7 +67,6 @@ The full automation process after configuration in n8n:
 
 - Compare each week with the previous one to show whether refreshed pages moved.
 - Check whether each flagged query already appears in AI Overviews, and adjust the brief toward getting cited.
-- Send a short Slack or email digest of the top three pages.
 
 ## Files
 
