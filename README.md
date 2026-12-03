@@ -62,13 +62,15 @@ The prompt also tells Claude to write **[CHECK]** instead of inventing a fact, p
 4. In **Save to Google Sheet**, paste your sheet's URL. Create a tab called `Briefs` with the column headers listed in [`configuration.md`](configuration.md).
 5. No search data yet? Pin [`gsc-response-sample.json`](gsc-response-sample.json) to the **Get Search Console data** node and run the rest of the workflow on it.
 
-The result on n8n after connecting Google seach console to n8n: 
+The result after connecting n8n to Claude & Google Search Console:  
 
-<img width="3221" height="650" alt="image" src="https://github.com/user-attachments/assets/3beb8e19-10ae-4eaa-8a37-59f8d6321ba4" />
+<img width="2505" height="1843" alt="image" src="https://github.com/user-attachments/assets/2d3b391b-3999-491f-b214-4294ce36f81c" />
+
+The full result is here: https://docs.google.com/spreadsheets/d/1OGEyA6HqoERNIOTnDKOjULex1cnjG3-CBHUHkFd80ds/edit?gid=736097423#gid=736097423 
 
 Note: The results highlighted here are from my portfolio.
 
-The full automation process after configuration on n8n: 
+The full automation process after configuration in n8n: 
 
 <img width="3408" height="1913" alt="image" src="https://github.com/user-attachments/assets/8a36fa1f-5d36-41aa-a509-a0081d7960e6" />
 
