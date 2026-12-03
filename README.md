@@ -2,9 +2,9 @@
 
 An n8n workflow that pulls Google Search Console data every week, flags the pages that are closest to winning more traffic, and drafts a refresh brief for each one with Claude. Every brief lands in a Google Sheet for a person to review before anything changes on the site.
 
-> **Status:** built and tested with sample data. Waiting for live Search Console data from the site it monitors. *(Update this line once it has run on real data.)*
+> **Status:** built and tested with sample data. The workflow process: 
 
-![Workflow canvas](workflow-canvas.png)
+<img width="2306" height="559" alt="image" src="https://github.com/user-attachments/assets/a813ade7-0ea2-46df-9b3c-386249b1a388" />
 
 ## The problem
 
@@ -43,7 +43,7 @@ AI drafts the brief; a person decides what ships. The sheet has three columns th
 - `final_version`: what was actually published
 - `what_i_changed`: how and why the AI draft was edited
 
-The prompt also tells Claude to write **[CHECK]** instead of inventing a fact, price or statistic, so gaps are easy to spot.
+The prompt also tells Claude to write **[CHECK]** instead of inventing a fact, price, or statistic, so gaps are easy to spot.
 
 ### Example of an edit *(fill in after the first real run)*
 
@@ -62,11 +62,15 @@ The prompt also tells Claude to write **[CHECK]** instead of inventing a fact, p
 4. In **Save to Google Sheet**, paste your sheet's URL. Create a tab called `Briefs` with the column headers listed in [`configuration.md`](configuration.md).
 5. No search data yet? Pin [`gsc-response-sample.json`](gsc-response-sample.json) to the **Get Search Console data** node and run the rest of the workflow on it.
 
-## Results *(fill in once it runs on real data)*
+The result on n8n after connecting Google seach console to n8n: 
 
-- Pages flagged per week:
-- Briefs accepted with no edits / light edits / rewritten:
-- Change in position or CTR for refreshed pages:
+<img width="3221" height="650" alt="image" src="https://github.com/user-attachments/assets/3beb8e19-10ae-4eaa-8a37-59f8d6321ba4" />
+
+Note: The results highlighted here are from my portfolio.
+
+The full automation process after configuration on n8n: 
+
+<img width="3408" height="1913" alt="image" src="https://github.com/user-attachments/assets/8a36fa1f-5d36-41aa-a509-a0081d7960e6" />
 
 ## What I'd add next
 
@@ -83,4 +87,7 @@ The prompt also tells Claude to write **[CHECK]** instead of inventing a fact, p
 | `refresh-brief.md` | The Claude prompt and why it's written that way |
 | `gsc-response-sample.json` | Sample Search Console response for testing |
 | `configuration.md` | Setup, tuning and troubleshooting |
-| `workflow-canvas.png` | Screenshot of the workflow *(add after building)* |
+| `workflow-canvas.png` | Screenshot of the workflow *(add after building)*|
+
+
+
