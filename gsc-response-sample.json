@@ -1,0 +1,10 @@
+{
+  "rows": [
+    { "keys": ["https://example.com/blog/receive-usd-payments", "how to receive usd payments as a freelancer"], "clicks": 4, "impressions": 1240, "ctr": 0.0032, "position": 11.4 },
+    { "keys": ["https://example.com/blog/tool-a-vs-tool-b", "tool a vs tool b"], "clicks": 38, "impressions": 2100, "ctr": 0.0181, "position": 6.2 },
+    { "keys": ["https://example.com/blog/stablecoin-guide", "usdt vs usdc for payments"], "clicks": 9, "impressions": 640, "ctr": 0.0141, "position": 14.8 },
+    { "keys": ["https://example.com/blog/invoice-template", "freelance invoice template"], "clicks": 2, "impressions": 310, "ctr": 0.0065, "position": 4.9 },
+    { "keys": ["https://example.com/", "example brand"], "clicks": 120, "impressions": 400, "ctr": 0.3, "position": 1.1 }
+  ],
+  "responseAggregationType": "byPage"
+}
